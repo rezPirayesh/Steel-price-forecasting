@@ -115,7 +115,7 @@ Or open the notebook in Google Colab, upload the two CSV files, and choose Runti
 
 ## How this project was built
 
-I developed this project with the help of an AI assistant (Claude by Anthropic), which wrote the first version of the code. I ran it on the real data, checked the outputs, and wrote the interpretation. Any errors in the interpretation are mine.
+I developed this project with the help of an AI assistant (Claude), which wrote the first version of the code. I ran it on the real data, checked the outputs, and wrote the interpretation. Any errors in the interpretation are mine.
 
 ## Data sources
 
