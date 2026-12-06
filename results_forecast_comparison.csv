@@ -1,0 +1,11 @@
+series,model,RMSE,MAE,direction hit rate,RMSE vs naive
+iron_ore,naive,0.0911,0.0686,,1.0
+iron_ore,drift,0.0922,0.0692,0.5169,1.0118
+iron_ore,AR,0.0907,0.0682,0.5056,0.9961
+iron_ore,Ridge (both series),0.0914,0.0685,0.5169,1.0035
+iron_ore,Gradient boosting,0.0972,0.0734,0.5225,1.0671
+steel_ppi,naive,0.0287,0.0215,,1.0
+steel_ppi,drift,0.0287,0.0217,0.5169,1.0006
+steel_ppi,AR,0.0238,0.0174,0.6854,0.8279
+steel_ppi,Ridge (both series),0.0231,0.0173,0.6685,0.8041
+steel_ppi,Gradient boosting,0.0248,0.0187,0.6517,0.8647

@@ -1,0 +1,6 @@
+,value
+"margin, re-optimized (mean)",84312.07114669512
+"margin, plan fixed at today's prices (mean)",54453.88241104141
+mean regret of keeping today's plan,29858.18873565371
+share of scenarios where the optimal mix changes by more than 5%,0.329
+share of scenarios where angle bars should not be produced,0.329
